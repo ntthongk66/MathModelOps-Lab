@@ -1,0 +1,18 @@
+name: Deploy Staging Template
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy placeholder
+        run: |
+          echo "This is a template for your staging deployment."
+          echo "Hint 1: Add provider CLI login using GitHub Secrets."
+          echo "Hint 2: Deploy the image built in CI."
+          echo "Hint 3: Add a smoke test calling /health after deploy."
